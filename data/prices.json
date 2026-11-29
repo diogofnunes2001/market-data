@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T16:50:23.117009+00:00",
+  "generated_at_utc": "2026-11-29T16:55:07.200124+00:00",
   "quotes": {
     "SXR8.DE": {
       "symbol": "SXR8.DE",
@@ -28,10 +28,10 @@
     "GC=F": {
       "symbol": "GC=F",
       "currency": "USD",
-      "price": 3674.7,
+      "price": 3674.6001,
       "previous_close": 3535.8,
-      "change": 138.8999,
-      "change_percent": 3.9284,
+      "change": 138.8,
+      "change_percent": 3.9256,
       "last_bar_time_lisbon": "2026-11-27T17:59:00+00:00",
       "last_bar_time_utc": "2026-11-27T17:59:00+00:00",
       "bar_interval": "1m",
@@ -148,12 +148,12 @@
     "BTC-USD": {
       "symbol": "BTC-USD",
       "currency": "USD",
-      "price": 59567.3086,
-      "previous_close": 59866.3711,
-      "change": -299.0625,
-      "change_percent": -0.4996,
-      "last_bar_time_lisbon": "2026-11-28T16:50:00+00:00",
-      "last_bar_time_utc": "2026-11-28T16:50:00+00:00",
+      "price": 60022.6289,
+      "previous_close": 59321.4219,
+      "change": 701.207,
+      "change_percent": 1.182,
+      "last_bar_time_lisbon": "2026-11-29T16:55:00+00:00",
+      "last_bar_time_utc": "2026-11-29T16:55:00+00:00",
       "bar_interval": "1m",
       "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
     },
@@ -171,7 +171,7 @@
     },
     "^STOXX50E": {
       "symbol": "^STOXX50E",
-      "currency": "EUR",
+      "currency": null,
       "price": 6086.6699,
       "previous_close": 6014.7402,
       "change": 71.9297,
@@ -181,15 +181,15 @@
       "bar_interval": "1m",
       "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
     },
-    "ADBE": {
-      "symbol": "ADBE",
-      "currency": "USD",
-      "price": 234.94,
-      "previous_close": 232.83,
-      "change": 2.11,
-      "change_percent": 0.9062,
-      "last_bar_time_lisbon": "2026-11-27T17:59:00+00:00",
-      "last_bar_time_utc": "2026-11-27T17:59:00+00:00",
+    "^IBEX": {
+      "symbol": "^IBEX",
+      "currency": "EUR",
+      "price": 19380.0996,
+      "previous_close": 19057.9004,
+      "change": 322.1992,
+      "change_percent": 1.6906,
+      "last_bar_time_lisbon": "2026-11-27T16:29:00+00:00",
+      "last_bar_time_utc": "2026-11-27T16:29:00+00:00",
       "bar_interval": "1m",
       "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
     },
@@ -205,39 +205,39 @@
       "bar_interval": "1m",
       "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
     },
-    "^FCHI": {
-      "symbol": "^FCHI",
-      "currency": "EUR",
-      "price": 8159.29,
-      "previous_close": 8108.7402,
-      "change": 50.5498,
-      "change_percent": 0.6234,
-      "last_bar_time_lisbon": "2026-11-27T16:29:00+00:00",
-      "last_bar_time_utc": "2026-11-27T16:29:00+00:00",
-      "bar_interval": "1m",
-      "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
-    },
-    "ASML.AS": {
-      "symbol": "ASML.AS",
-      "currency": "EUR",
-      "price": 1195.2,
-      "previous_close": 1168.2,
-      "change": 27.0,
-      "change_percent": 2.3112,
-      "last_bar_time_lisbon": "2026-11-27T16:29:00+00:00",
-      "last_bar_time_utc": "2026-11-27T16:29:00+00:00",
-      "bar_interval": "1m",
-      "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
-    },
-    "GOOGL": {
-      "symbol": "GOOGL",
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
       "currency": "USD",
-      "price": 274.78,
-      "previous_close": 273.1,
-      "change": 1.68,
-      "change_percent": 0.6152,
+      "price": 104.014,
+      "previous_close": 103.67,
+      "change": 0.344,
+      "change_percent": 0.3318,
       "last_bar_time_lisbon": "2026-11-27T17:59:00+00:00",
       "last_bar_time_utc": "2026-11-27T17:59:00+00:00",
+      "bar_interval": "1m",
+      "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "currency": "USD",
+      "price": 350.36,
+      "previous_close": 342.34,
+      "change": 8.02,
+      "change_percent": 2.3427,
+      "last_bar_time_lisbon": "2026-11-27T17:45:00+00:00",
+      "last_bar_time_utc": "2026-11-27T17:45:00+00:00",
+      "bar_interval": "1m",
+      "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
+    },
+    "XOM": {
+      "symbol": "XOM",
+      "currency": "USD",
+      "price": 160.52,
+      "previous_close": 158.08,
+      "change": 2.44,
+      "change_percent": 1.5435,
+      "last_bar_time_lisbon": "2026-11-27T17:45:00+00:00",
+      "last_bar_time_utc": "2026-11-27T17:45:00+00:00",
       "bar_interval": "1m",
       "source": "Yahoo Finance via yfinance (unofficial; may be delayed)"
     },
